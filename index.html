@@ -187,7 +187,8 @@
             const userName = document.getElementById('userName').value.trim();
             const defaultName = 'आपकी ओर से';
             const finalName = userName ? userName : defaultName;
-            const message = `Happy Children’s Day! 🎉 ${finalName} की ओर से हार्दिक शुभकामनाएँ 💖🎈`;
+            const pageUrl = 'https://bal-divas-2-ad.vercel.app/';
+            const message = `Happy Children’s Day! 🎉 ${finalName} की ओर से हार्दिक शुभकामनाएँ 💖🎈 देखिए ये प्यारा पेज 👉 ${pageUrl}`;
             const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
             window.open(whatsappUrl, '_blank');
         }
